@@ -11,7 +11,7 @@ PII anonymization framework.
 
 **New here?** In one sentence: Carnaval lets you use a cloud AI on your
 documents *without* handing it the names, addresses or bank details they
-contain — it puts a mask on the sensitive data, and lifts it once the AI has
+contain - it puts a mask on the sensitive data, and lifts it once the AI has
 answered. Curious? The **[Quickstart](Quickstart)** gets you running in
 five minutes.
 
