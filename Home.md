@@ -4,7 +4,7 @@
 
 <h1 align="center">Carnaval Wiki</h1>
 
-<p align="center"><em>The art of the mask &mdash; hide the identity, keep the meaning.</em></p>
+<p align="center"><em>The art of the mask - hide the identity, keep the meaning.</em></p>
 
 Welcome! This wiki is the complete guide to **Carnaval**, the reversible
 PII anonymization framework.
