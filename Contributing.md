@@ -2,9 +2,9 @@
 
 Thank you for your interest in improving Carnaval. This page is the
 wiki-friendly summary; the canonical contribution guide is
-[`CONTRIBUTING.md`](https://github.com/Okapi49/carnaval/blob/main/CONTRIBUTING.md) at the repository root, and all
+[`CONTRIBUTING.md`](https://github.com/carnaval-ai/carnaval/blob/main/CONTRIBUTING.md) at the repository root, and all
 participants are expected to follow the
-[Code of Conduct](https://github.com/Okapi49/carnaval/blob/main/CODE_OF_CONDUCT.md).
+[Code of Conduct](https://github.com/carnaval-ai/carnaval/blob/main/CODE_OF_CONDUCT.md).
 
 ## Ways to contribute
 
